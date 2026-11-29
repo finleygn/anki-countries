@@ -1,6 +1,6 @@
-## AnkiNations
+## AnkiCountries
 
-An [anki](https://apps.ankiweb.net/) deck for learning the flags, capitals, and locations of the sovereign nations of the world.
+An [anki](https://apps.ankiweb.net/) deck for learning the flags, capitals, and locations of the countries of the world.
 
 ### Example Data
 
@@ -13,14 +13,14 @@ An [anki](https://apps.ankiweb.net/) deck for learning the flags, capitals, and 
 
 The nations included are defined by the "Countries" section of the English Wikipedia page: [List of countries](https://simple.wikipedia.org/wiki/List_of_countries).
 
-These are all the recognised united nations sovereign nations and observer states. This isn't my opinion on what countries should be recognised.
+These are all the recognised united nations sovereign states and observer states. This isn't my opinion on what countries should be recognised.
 
 ### Why another deck?
 
 Other decks I could find had a few problems.
 
 - They included countries inconsistently, having some disputed nations but not others.
-- The location prompts had different map styles. Some were on a globe, some were 2d maps. This deck has consistent styling (I also prefer to not have surrounding borders for the locations).
+- The location prompts had different map styles. Some were rendered on a globe and some were 2D maps. This deck has consistent styling (I also prefer to not have surrounding borders of other countries for the locations).
 - They weren't always updated with the latest flag changes. This deck can be regenerated at the click of a button so as long as the source data gets updated (and I remember) it will be easy to keep this up to date.
 
 ### Sources
