@@ -7,7 +7,7 @@ An [anki](https://apps.ankiweb.net/) deck for learning the flags, capitals, and 
 | Country        | Capital | Flag                                                                                                             | Location                                                                                                              |
 | -------------- | ------- | ---------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
 | Vietnam        | Hanoi   | ![Flag of Vietnam](https://raw.githubusercontent.com/finleygn/anki-nations/refs/heads/main/flags/VNM.png)        | ![Flag of Vietnam](https://raw.githubusercontent.com/finleygn/anki-nations/refs/heads/main/globes/VNM.png)            |
-| United Kingdom | London  | ![Flag of United Kingdom](https://raw.githubusercontent.com/finleygn/anki-nations/refs/heads/main/flags/GBR.png) | ![Boundary of United Kingdom](https://raw.githubusercontent.com/finleygn/anki-nations/refs/heads/main/globes/VNM.png) |
+| United Kingdom | London  | ![Flag of United Kingdom](https://raw.githubusercontent.com/finleygn/anki-nations/refs/heads/main/flags/GBR.png) | ![Boundary of United Kingdom](https://raw.githubusercontent.com/finleygn/anki-nations/refs/heads/main/globes/GBR.png) |
 
 ### Included nations
 
