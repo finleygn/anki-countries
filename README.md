@@ -4,14 +4,14 @@ An [anki](https://apps.ankiweb.net/) deck for learning the flags, capitals, and 
 
 ### Example Data
 
-| Country        | Capital | Flag                                       | Location                                        |
-| -------------- | ------- | ------------------------------------------ | ----------------------------------------------- |
-| Vietnam        | Hanoi   | ![Flag of Vietnam](./flags/VNM.png)        | ![Flag of Vietnam](./globes/VNM.png)            |
-| United Kingdom | London  | ![Flag of United Kingdom](./flags/GBR.png) | ![Boundary of United Kingdom](./globes/GBR.png) |
+| Country        | Capital | Flag                                                                                                             | Location                                                                                                              |
+| -------------- | ------- | ---------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| Vietnam        | Hanoi   | ![Flag of Vietnam](https://raw.githubusercontent.com/finleygn/anki-nations/refs/heads/main/flags/VNM.png)        | ![Flag of Vietnam](https://raw.githubusercontent.com/finleygn/anki-nations/refs/heads/main/globes/VNM.png)            |
+| United Kingdom | London  | ![Flag of United Kingdom](https://raw.githubusercontent.com/finleygn/anki-nations/refs/heads/main/flags/GBR.png) | ![Boundary of United Kingdom](https://raw.githubusercontent.com/finleygn/anki-nations/refs/heads/main/globes/VNM.png) |
 
 ### Included nations
 
-The nations included are defined by the "Countries" section of the English Wikipedia page: [List of countries](https://wikipedia.org).
+The nations included are defined by the "Countries" section of the English Wikipedia page: [List of countries](https://simple.wikipedia.org/wiki/List_of_countries).
 
 These are all the recognised united nations sovereign nations and observer states. This isn't my opinion on what countries should be recognised.
 
