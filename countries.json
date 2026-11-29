@@ -1,0 +1,1569 @@
+[
+  {
+    "id": "AFG",
+    "name": "Afghanistan",
+    "capital": [
+      "Kabul"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_the_Taliban.svg/500px-Flag_of_the_Taliban.svg.png"
+  },
+  {
+    "id": "ALB",
+    "name": "Albania",
+    "capital": [
+      "Tirana"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Flag_of_Albania.svg/500px-Flag_of_Albania.svg.png"
+  },
+  {
+    "id": "DZA",
+    "name": "Algeria",
+    "capital": [
+      "Algiers"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/500px-Flag_of_Algeria.svg.png"
+  },
+  {
+    "id": "AND",
+    "name": "Andorra",
+    "capital": [
+      "Andorra la Vella"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Andorra.svg/500px-Flag_of_Andorra.svg.png"
+  },
+  {
+    "id": "AGO",
+    "name": "Angola",
+    "capital": [
+      "Luanda"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Flag_of_Angola.svg/500px-Flag_of_Angola.svg.png"
+  },
+  {
+    "id": "ATG",
+    "name": "Antigua and Barbuda",
+    "capital": [
+      "St. John's"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Antigua_and_Barbuda.svg/500px-Flag_of_Antigua_and_Barbuda.svg.png"
+  },
+  {
+    "id": "ARG",
+    "name": "Argentina",
+    "capital": [
+      "Buenos Aires"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/500px-Flag_of_Argentina.svg.png"
+  },
+  {
+    "id": "ARM",
+    "name": "Armenia",
+    "capital": [
+      "Yerevan"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Flag_of_Armenia.svg/500px-Flag_of_Armenia.svg.png"
+  },
+  {
+    "id": "AUS",
+    "name": "Australia",
+    "capital": [
+      "Canberra"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Flag_of_Australia_(converted).svg/500px-Flag_of_Australia_(converted).svg.png"
+  },
+  {
+    "id": "AUT",
+    "name": "Austria",
+    "capital": [
+      "Vienna"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/500px-Flag_of_Austria.svg.png"
+  },
+  {
+    "id": "AZE",
+    "name": "Azerbaijan",
+    "capital": [
+      "Baku"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Flag_of_Azerbaijan.svg/500px-Flag_of_Azerbaijan.svg.png"
+  },
+  {
+    "id": "BHR",
+    "name": "Bahrain",
+    "capital": [
+      "Manama"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Bahrain.svg/500px-Flag_of_Bahrain.svg.png"
+  },
+  {
+    "id": "BGD",
+    "name": "Bangladesh",
+    "capital": [
+      "Dhaka"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Flag_of_Bangladesh.svg/500px-Flag_of_Bangladesh.svg.png"
+  },
+  {
+    "id": "BRB",
+    "name": "Barbados",
+    "capital": [
+      "Bridgetown"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Flag_of_Barbados.svg/500px-Flag_of_Barbados.svg.png"
+  },
+  {
+    "id": "BLR",
+    "name": "Belarus",
+    "capital": [
+      "Minsk"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Flag_of_Belarus.svg/500px-Flag_of_Belarus.svg.png"
+  },
+  {
+    "id": "BEL",
+    "name": "Belgium",
+    "capital": [
+      "Brussels"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/500px-Flag_of_Belgium.svg.png"
+  },
+  {
+    "id": "BLZ",
+    "name": "Belize",
+    "capital": [
+      "Belmopan"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Flag_of_Belize.svg/500px-Flag_of_Belize.svg.png"
+  },
+  {
+    "id": "BEN",
+    "name": "Benin",
+    "capital": [
+      "Porto-Novo"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Benin.svg/500px-Flag_of_Benin.svg.png"
+  },
+  {
+    "id": "BTN",
+    "name": "Bhutan",
+    "capital": [
+      "Thimphu"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Flag_of_Bhutan.svg/500px-Flag_of_Bhutan.svg.png"
+  },
+  {
+    "id": "BOL",
+    "name": "Bolivia",
+    "capital": [
+      "La Paz",
+      "Sucre"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Bolivia.svg/500px-Flag_of_Bolivia.svg.png"
+  },
+  {
+    "id": "BIH",
+    "name": "Bosnia and Herzegovina",
+    "capital": [
+      "Sarajevo"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Flag_of_Bosnia_and_Herzegovina.svg/500px-Flag_of_Bosnia_and_Herzegovina.svg.png"
+  },
+  {
+    "id": "BWA",
+    "name": "Botswana",
+    "capital": [
+      "Gaborone"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_Botswana.svg/500px-Flag_of_Botswana.svg.png"
+  },
+  {
+    "id": "BRA",
+    "name": "Brazil",
+    "capital": [
+      "Brasília"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/500px-Flag_of_Brazil.svg.png"
+  },
+  {
+    "id": "BRN",
+    "name": "Brunei",
+    "capital": [
+      "Bandar Seri Begawan"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Brunei.svg/500px-Flag_of_Brunei.svg.png"
+  },
+  {
+    "id": "BGR",
+    "name": "Bulgaria",
+    "capital": [
+      "Sofia"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/500px-Flag_of_Bulgaria.svg.png"
+  },
+  {
+    "id": "BFA",
+    "name": "Burkina Faso",
+    "capital": [
+      "Ouagadougou"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Burkina_Faso.svg/500px-Flag_of_Burkina_Faso.svg.png"
+  },
+  {
+    "id": "BDI",
+    "name": "Burundi",
+    "capital": [
+      "Gitega"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Flag_of_Burundi.svg/500px-Flag_of_Burundi.svg.png"
+  },
+  {
+    "id": "KHM",
+    "name": "Cambodia",
+    "capital": [
+      "Phnom Penh"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_Cambodia.svg/500px-Flag_of_Cambodia.svg.png"
+  },
+  {
+    "id": "CMR",
+    "name": "Cameroon",
+    "capital": [
+      "Yaoundé"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Flag_of_Cameroon.svg/500px-Flag_of_Cameroon.svg.png"
+  },
+  {
+    "id": "CAN",
+    "name": "Canada",
+    "capital": [
+      "Ottawa"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Canada_(Pantone).svg/500px-Flag_of_Canada_(Pantone).svg.png"
+  },
+  {
+    "id": "CPV",
+    "name": "Cape Verde",
+    "capital": [
+      "Praia"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Cape_Verde_(10-17).svg/500px-Flag_of_Cape_Verde_(10-17).svg.png"
+  },
+  {
+    "id": "CAF",
+    "name": "Central African Republic",
+    "capital": [
+      "Bangui"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Central_African_Republic.svg/500px-Flag_of_the_Central_African_Republic.svg.png"
+  },
+  {
+    "id": "TCD",
+    "name": "Chad",
+    "capital": [
+      "N'Djamena"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Flag_of_Chad.svg/500px-Flag_of_Chad.svg.png"
+  },
+  {
+    "id": "CHL",
+    "name": "Chile",
+    "capital": [
+      "Santiago"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/500px-Flag_of_Chile.svg.png"
+  },
+  {
+    "id": "CHN",
+    "name": "China",
+    "capital": [
+      "Beijing"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People's_Republic_of_China.svg/500px-Flag_of_the_People's_Republic_of_China.svg.png"
+  },
+  {
+    "id": "COL",
+    "name": "Colombia",
+    "capital": [
+      "Bogotá"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/500px-Flag_of_Colombia.svg.png"
+  },
+  {
+    "id": "COM",
+    "name": "Comoros",
+    "capital": [
+      "Moroni"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Flag_of_the_Comoros.svg/500px-Flag_of_the_Comoros.svg.png"
+  },
+  {
+    "id": "CRI",
+    "name": "Costa Rica",
+    "capital": [
+      "San José"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Flag_of_Costa_Rica.svg/500px-Flag_of_Costa_Rica.svg.png"
+  },
+  {
+    "id": "HRV",
+    "name": "Croatia",
+    "capital": [
+      "Zagreb"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Croatia.svg/500px-Flag_of_Croatia.svg.png"
+  },
+  {
+    "id": "CUB",
+    "name": "Cuba",
+    "capital": [
+      "Havana"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/500px-Flag_of_Cuba.svg.png"
+  },
+  {
+    "id": "CYP",
+    "name": "Cyprus",
+    "capital": [
+      "Nicosia"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Cyprus.svg/500px-Flag_of_Cyprus.svg.png"
+  },
+  {
+    "id": "CZE",
+    "name": "Czech Republic",
+    "capital": [
+      "Prague"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/500px-Flag_of_the_Czech_Republic.svg.png"
+  },
+  {
+    "id": "COD",
+    "name": "Democratic Republic of the Congo",
+    "capital": [
+      "Kinshasa"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Flag_of_the_Democratic_Republic_of_the_Congo.svg/500px-Flag_of_the_Democratic_Republic_of_the_Congo.svg.png"
+  },
+  {
+    "id": "DNK",
+    "name": "Denmark",
+    "capital": [
+      "Copenhagen"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/500px-Flag_of_Denmark.svg.png"
+  },
+  {
+    "id": "DJI",
+    "name": "Djibouti",
+    "capital": [
+      "Djibouti"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Flag_of_Djibouti.svg/500px-Flag_of_Djibouti.svg.png"
+  },
+  {
+    "id": "DMA",
+    "name": "Dominica",
+    "capital": [
+      "Roseau"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Flag_of_Dominica.svg/500px-Flag_of_Dominica.svg.png"
+  },
+  {
+    "id": "DOM",
+    "name": "Dominican Republic",
+    "capital": [
+      "Santo Domingo"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_the_Dominican_Republic.svg/500px-Flag_of_the_Dominican_Republic.svg.png"
+  },
+  {
+    "id": "ECU",
+    "name": "Ecuador",
+    "capital": [
+      "Quito"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e8/Flag_of_Ecuador.svg/500px-Flag_of_Ecuador.svg.png"
+  },
+  {
+    "id": "EGY",
+    "name": "Egypt",
+    "capital": [
+      "Cairo"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/500px-Flag_of_Egypt.svg.png"
+  },
+  {
+    "id": "SLV",
+    "name": "El Salvador",
+    "capital": [
+      "San Salvador"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Flag_of_El_Salvador.svg/500px-Flag_of_El_Salvador.svg.png"
+  },
+  {
+    "id": "GNQ",
+    "name": "Equatorial Guinea",
+    "capital": [
+      "Ciudad de la Paz"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Equatorial_Guinea.svg/500px-Flag_of_Equatorial_Guinea.svg.png"
+  },
+  {
+    "id": "ERI",
+    "name": "Eritrea",
+    "capital": [
+      "Asmara"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/29/Flag_of_Eritrea.svg/500px-Flag_of_Eritrea.svg.png"
+  },
+  {
+    "id": "EST",
+    "name": "Estonia",
+    "capital": [
+      "Tallinn"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Flag_of_Estonia.svg/500px-Flag_of_Estonia.svg.png"
+  },
+  {
+    "id": "SWZ",
+    "name": "Eswatini",
+    "capital": [
+      "Mbabane",
+      "Lobamba"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Flag_of_Eswatini.svg/500px-Flag_of_Eswatini.svg.png"
+  },
+  {
+    "id": "ETH",
+    "name": "Ethiopia",
+    "capital": [
+      "Addis Ababa"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_Ethiopia.svg/500px-Flag_of_Ethiopia.svg.png"
+  },
+  {
+    "id": "FSM",
+    "name": "Federated States of Micronesia",
+    "capital": [
+      "Palikir"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Flag_of_the_Federated_States_of_Micronesia.svg/500px-Flag_of_the_Federated_States_of_Micronesia.svg.png"
+  },
+  {
+    "id": "FJI",
+    "name": "Fiji",
+    "capital": [
+      "Suva"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Fiji.svg/500px-Flag_of_Fiji.svg.png"
+  },
+  {
+    "id": "FIN",
+    "name": "Finland",
+    "capital": [
+      "Helsinki"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/500px-Flag_of_Finland.svg.png"
+  },
+  {
+    "id": "FRA",
+    "name": "France",
+    "capital": [
+      "Paris"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/500px-Flag_of_France.svg.png"
+  },
+  {
+    "id": "GAB",
+    "name": "Gabon",
+    "capital": [
+      "Libreville"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/Flag_of_Gabon.svg/500px-Flag_of_Gabon.svg.png"
+  },
+  {
+    "id": "GEO",
+    "name": "Georgia",
+    "capital": [
+      "Tbilisi"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Georgia.svg/500px-Flag_of_Georgia.svg.png"
+  },
+  {
+    "id": "DEU",
+    "name": "Germany",
+    "capital": [
+      "Berlin"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/500px-Flag_of_Germany.svg.png"
+  },
+  {
+    "id": "GHA",
+    "name": "Ghana",
+    "capital": [
+      "Accra"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Ghana.svg/500px-Flag_of_Ghana.svg.png"
+  },
+  {
+    "id": "GRC",
+    "name": "Greece",
+    "capital": [
+      "Athens"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/500px-Flag_of_Greece.svg.png"
+  },
+  {
+    "id": "GRD",
+    "name": "Grenada",
+    "capital": [
+      "St. George's"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Grenada.svg/500px-Flag_of_Grenada.svg.png"
+  },
+  {
+    "id": "GTM",
+    "name": "Guatemala",
+    "capital": [
+      "Guatemala City"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Flag_of_Guatemala.svg/500px-Flag_of_Guatemala.svg.png"
+  },
+  {
+    "id": "GIN",
+    "name": "Guinea",
+    "capital": [
+      "Conakry"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Flag_of_Guinea.svg/500px-Flag_of_Guinea.svg.png"
+  },
+  {
+    "id": "GNB",
+    "name": "Guinea-Bissau",
+    "capital": [
+      "Bissau"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Guinea-Bissau.svg/500px-Flag_of_Guinea-Bissau.svg.png"
+  },
+  {
+    "id": "GUY",
+    "name": "Guyana",
+    "capital": [
+      "Georgetown"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_Guyana.svg/500px-Flag_of_Guyana.svg.png"
+  },
+  {
+    "id": "HTI",
+    "name": "Haiti",
+    "capital": [
+      "Port-au-Prince"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Haiti.svg/500px-Flag_of_Haiti.svg.png"
+  },
+  {
+    "id": "HND",
+    "name": "Honduras",
+    "capital": [
+      "Tegucigalpa"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Honduras_(1949%E2%80%932022%2C_2026%E2%80%93present).svg/500px-Flag_of_Honduras_(1949%E2%80%932022%2C_2026%E2%80%93present).svg.png"
+  },
+  {
+    "id": "HUN",
+    "name": "Hungary",
+    "capital": [
+      "Budapest"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Hungary.svg/500px-Flag_of_Hungary.svg.png"
+  },
+  {
+    "id": "ISL",
+    "name": "Iceland",
+    "capital": [
+      "Reykjavík"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Iceland.svg/500px-Flag_of_Iceland.svg.png"
+  },
+  {
+    "id": "IND",
+    "name": "India",
+    "capital": [
+      "New Delhi"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_India.svg/500px-Flag_of_India.svg.png"
+  },
+  {
+    "id": "IDN",
+    "name": "Indonesia",
+    "capital": [
+      "Jakarta"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/500px-Flag_of_Indonesia.svg.png"
+  },
+  {
+    "id": "IRN",
+    "name": "Iran",
+    "capital": [
+      "Tehran"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Flag_of_Iran.svg/500px-Flag_of_Iran.svg.png"
+  },
+  {
+    "id": "IRQ",
+    "name": "Iraq",
+    "capital": [
+      "Baghdad"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Flag_of_Iraq.svg/500px-Flag_of_Iraq.svg.png"
+  },
+  {
+    "id": "IRL",
+    "name": "Ireland",
+    "capital": [
+      "Dublin"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/500px-Flag_of_Ireland.svg.png"
+  },
+  {
+    "id": "ISR",
+    "name": "Israel",
+    "capital": [
+      "Jerusalem"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/Flag_of_Israel.svg/500px-Flag_of_Israel.svg.png"
+  },
+  {
+    "id": "ITA",
+    "name": "Italy",
+    "capital": [
+      "Rome"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/500px-Flag_of_Italy.svg.png"
+  },
+  {
+    "id": "CIV",
+    "name": "Ivory Coast",
+    "capital": [
+      "Yamoussoukro"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_C%C3%B4te_d'Ivoire.svg/500px-Flag_of_C%C3%B4te_d'Ivoire.svg.png"
+  },
+  {
+    "id": "JAM",
+    "name": "Jamaica",
+    "capital": [
+      "Kingston"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Jamaica.svg/500px-Flag_of_Jamaica.svg.png"
+  },
+  {
+    "id": "JPN",
+    "name": "Japan",
+    "capital": [
+      "Tokyo"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Japan.svg/500px-Flag_of_Japan.svg.png"
+  },
+  {
+    "id": "JOR",
+    "name": "Jordan",
+    "capital": [
+      "Amman"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Flag_of_Jordan.svg/500px-Flag_of_Jordan.svg.png"
+  },
+  {
+    "id": "KAZ",
+    "name": "Kazakhstan",
+    "capital": [
+      "Astana"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kazakhstan.svg/500px-Flag_of_Kazakhstan.svg.png"
+  },
+  {
+    "id": "KEN",
+    "name": "Kenya",
+    "capital": [
+      "Nairobi"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Kenya.svg/500px-Flag_of_Kenya.svg.png"
+  },
+  {
+    "id": "KIR",
+    "name": "Kiribati",
+    "capital": [
+      "South Tarawa"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Flag_of_Kiribati.svg/500px-Flag_of_Kiribati.svg.png"
+  },
+  {
+    "id": "KWT",
+    "name": "Kuwait",
+    "capital": [
+      "Kuwait City"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Flag_of_Kuwait.svg/500px-Flag_of_Kuwait.svg.png"
+  },
+  {
+    "id": "KGZ",
+    "name": "Kyrgyzstan",
+    "capital": [
+      "Bishkek"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Flag_of_Kyrgyzstan.svg/500px-Flag_of_Kyrgyzstan.svg.png"
+  },
+  {
+    "id": "LAO",
+    "name": "Laos",
+    "capital": [
+      "Vientiane"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Flag_of_Laos.svg/500px-Flag_of_Laos.svg.png"
+  },
+  {
+    "id": "LVA",
+    "name": "Latvia",
+    "capital": [
+      "Riga"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Latvia.svg/500px-Flag_of_Latvia.svg.png"
+  },
+  {
+    "id": "LBN",
+    "name": "Lebanon",
+    "capital": [
+      "Beirut"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Flag_of_Lebanon.svg/500px-Flag_of_Lebanon.svg.png"
+  },
+  {
+    "id": "LSO",
+    "name": "Lesotho",
+    "capital": [
+      "Maseru"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Flag_of_Lesotho.svg/500px-Flag_of_Lesotho.svg.png"
+  },
+  {
+    "id": "LBR",
+    "name": "Liberia",
+    "capital": [
+      "Monrovia"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Flag_of_Liberia.svg/500px-Flag_of_Liberia.svg.png"
+  },
+  {
+    "id": "LBY",
+    "name": "Libya",
+    "capital": [
+      "Tripoli"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Libya.svg/500px-Flag_of_Libya.svg.png"
+  },
+  {
+    "id": "LIE",
+    "name": "Liechtenstein",
+    "capital": [
+      "Vaduz"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/Flag_of_Liechtenstein.svg/500px-Flag_of_Liechtenstein.svg.png"
+  },
+  {
+    "id": "LTU",
+    "name": "Lithuania",
+    "capital": [
+      "Vilnius"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Lithuania.svg/500px-Flag_of_Lithuania.svg.png"
+  },
+  {
+    "id": "LUX",
+    "name": "Luxembourg",
+    "capital": [
+      "Luxembourg"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/500px-Flag_of_Luxembourg.svg.png"
+  },
+  {
+    "id": "MDG",
+    "name": "Madagascar",
+    "capital": [
+      "Antananarivo"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Madagascar.svg/500px-Flag_of_Madagascar.svg.png"
+  },
+  {
+    "id": "MWI",
+    "name": "Malawi",
+    "capital": [
+      "Lilongwe"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/Flag_of_Malawi.svg/500px-Flag_of_Malawi.svg.png"
+  },
+  {
+    "id": "MYS",
+    "name": "Malaysia",
+    "capital": [
+      "Kuala Lumpur"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Flag_of_Malaysia.svg/500px-Flag_of_Malaysia.svg.png"
+  },
+  {
+    "id": "MDV",
+    "name": "Maldives",
+    "capital": [
+      "Malé"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Flag_of_Maldives.svg/500px-Flag_of_Maldives.svg.png"
+  },
+  {
+    "id": "MLI",
+    "name": "Mali",
+    "capital": [
+      "Bamako"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_Mali.svg/500px-Flag_of_Mali.svg.png"
+  },
+  {
+    "id": "MLT",
+    "name": "Malta",
+    "capital": [
+      "Valletta"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Malta.svg/500px-Flag_of_Malta.svg.png"
+  },
+  {
+    "id": "MHL",
+    "name": "Marshall Islands",
+    "capital": [
+      "Majuro"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Flag_of_the_Marshall_Islands.svg/500px-Flag_of_the_Marshall_Islands.svg.png"
+  },
+  {
+    "id": "MRT",
+    "name": "Mauritania",
+    "capital": [
+      "Nouakchott"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Flag_of_Mauritania.svg/500px-Flag_of_Mauritania.svg.png"
+  },
+  {
+    "id": "MUS",
+    "name": "Mauritius",
+    "capital": [
+      "Port Louis"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Mauritius.svg/500px-Flag_of_Mauritius.svg.png"
+  },
+  {
+    "id": "MEX",
+    "name": "Mexico",
+    "capital": [
+      "Mexico City"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/500px-Flag_of_Mexico.svg.png"
+  },
+  {
+    "id": "MDA",
+    "name": "Moldova",
+    "capital": [
+      "Chișinău"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Moldova.svg/500px-Flag_of_Moldova.svg.png"
+  },
+  {
+    "id": "MCO",
+    "name": "Monaco",
+    "capital": [
+      "Monaco"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/Flag_of_Monaco.svg/500px-Flag_of_Monaco.svg.png"
+  },
+  {
+    "id": "MNG",
+    "name": "Mongolia",
+    "capital": [
+      "Ulaanbaatar"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Mongolia.svg/500px-Flag_of_Mongolia.svg.png"
+  },
+  {
+    "id": "MNE",
+    "name": "Montenegro",
+    "capital": [
+      "Podgorica"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Montenegro.svg/500px-Flag_of_Montenegro.svg.png"
+  },
+  {
+    "id": "MAR",
+    "name": "Morocco",
+    "capital": [
+      "Rabat"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Morocco.svg/500px-Flag_of_Morocco.svg.png"
+  },
+  {
+    "id": "MOZ",
+    "name": "Mozambique",
+    "capital": [
+      "Maputo"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_Mozambique.svg/500px-Flag_of_Mozambique.svg.png"
+  },
+  {
+    "id": "MMR",
+    "name": "Myanmar",
+    "capital": [
+      "Naypyidaw"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Flag_of_Myanmar.svg/500px-Flag_of_Myanmar.svg.png"
+  },
+  {
+    "id": "NAM",
+    "name": "Namibia",
+    "capital": [
+      "Windhoek"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Namibia.svg/500px-Flag_of_Namibia.svg.png"
+  },
+  {
+    "id": "NRU",
+    "name": "Nauru",
+    "capital": [
+      "Yaren District"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Flag_of_Nauru.svg/500px-Flag_of_Nauru.svg.png"
+  },
+  {
+    "id": "NPL",
+    "name": "Nepal",
+    "capital": [
+      "Kathmandu"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Flag_of_Nepal.svg/500px-Flag_of_Nepal.svg.png"
+  },
+  {
+    "id": "NLD",
+    "name": "Netherlands",
+    "capital": [
+      "Amsterdam"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Flag_of_the_Netherlands.svg/500px-Flag_of_the_Netherlands.svg.png"
+  },
+  {
+    "id": "NZL",
+    "name": "New Zealand",
+    "capital": [
+      "Wellington"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/500px-Flag_of_New_Zealand.svg.png"
+  },
+  {
+    "id": "NIC",
+    "name": "Nicaragua",
+    "capital": [
+      "Managua"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Nicaragua.svg/500px-Flag_of_Nicaragua.svg.png"
+  },
+  {
+    "id": "NER",
+    "name": "Niger",
+    "capital": [
+      "Niamey"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Flag_of_Niger.svg/500px-Flag_of_Niger.svg.png"
+  },
+  {
+    "id": "NGA",
+    "name": "Nigeria",
+    "capital": [
+      "Abuja"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Nigeria.svg/500px-Flag_of_Nigeria.svg.png"
+  },
+  {
+    "id": "PRK",
+    "name": "North Korea",
+    "capital": [
+      "Pyongyang"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_North_Korea_(Naenara_Oct_2026).svg/500px-Flag_of_North_Korea_(Naenara_Oct_2026).svg.png"
+  },
+  {
+    "id": "MKD",
+    "name": "North Macedonia",
+    "capital": [
+      "Skopje"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_North_Macedonia.svg/500px-Flag_of_North_Macedonia.svg.png"
+  },
+  {
+    "id": "NOR",
+    "name": "Norway",
+    "capital": [
+      "Oslo"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/500px-Flag_of_Norway.svg.png"
+  },
+  {
+    "id": "OMN",
+    "name": "Oman",
+    "capital": [
+      "Muscat"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Flag_of_Oman.svg/500px-Flag_of_Oman.svg.png"
+  },
+  {
+    "id": "PAK",
+    "name": "Pakistan",
+    "capital": [
+      "Islamabad"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/500px-Flag_of_Pakistan.svg.png"
+  },
+  {
+    "id": "PLW",
+    "name": "Palau",
+    "capital": [
+      "Ngerulmud"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Palau.svg/500px-Flag_of_Palau.svg.png"
+  },
+  {
+    "id": "PSE",
+    "name": "Palestine",
+    "capital": [
+      "Ramallah",
+      "East Jerusalem"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Flag_of_Palestine.svg/500px-Flag_of_Palestine.svg.png"
+  },
+  {
+    "id": "PAN",
+    "name": "Panama",
+    "capital": [
+      "Panama City"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Flag_of_Panama.svg/500px-Flag_of_Panama.svg.png"
+  },
+  {
+    "id": "PNG",
+    "name": "Papua New Guinea",
+    "capital": [
+      "Port Moresby"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Flag_of_Papua_New_Guinea.svg/500px-Flag_of_Papua_New_Guinea.svg.png"
+  },
+  {
+    "id": "PRY",
+    "name": "Paraguay",
+    "capital": [
+      "Asunción"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Flag_of_Paraguay.svg/500px-Flag_of_Paraguay.svg.png"
+  },
+  {
+    "id": "PER",
+    "name": "Peru",
+    "capital": [
+      "Lima"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/500px-Flag_of_Peru.svg.png"
+  },
+  {
+    "id": "PHL",
+    "name": "Philippines",
+    "capital": [
+      "Manila"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/500px-Flag_of_the_Philippines.svg.png"
+  },
+  {
+    "id": "POL",
+    "name": "Poland",
+    "capital": [
+      "Warsaw"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Flag_of_Poland.svg/500px-Flag_of_Poland.svg.png"
+  },
+  {
+    "id": "PRT",
+    "name": "Portugal",
+    "capital": [
+      "Lisbon"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Portugal_(official).svg/500px-Flag_of_Portugal_(official).svg.png"
+  },
+  {
+    "id": "QAT",
+    "name": "Qatar",
+    "capital": [
+      "Doha"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Qatar.svg/500px-Flag_of_Qatar.svg.png"
+  },
+  {
+    "id": "COG",
+    "name": "Republic of the Congo",
+    "capital": [
+      "Brazzaville"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_the_Republic_of_the_Congo.svg/500px-Flag_of_the_Republic_of_the_Congo.svg.png"
+  },
+  {
+    "id": "ROU",
+    "name": "Romania",
+    "capital": [
+      "Bucharest"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Romania.svg/500px-Flag_of_Romania.svg.png"
+  },
+  {
+    "id": "RUS",
+    "name": "Russia",
+    "capital": [
+      "Moscow"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/500px-Flag_of_Russia.svg.png"
+  },
+  {
+    "id": "RWA",
+    "name": "Rwanda",
+    "capital": [
+      "Kigali"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Flag_of_Rwanda.svg/500px-Flag_of_Rwanda.svg.png"
+  },
+  {
+    "id": "KNA",
+    "name": "Saint Kitts and Nevis",
+    "capital": [
+      "Basseterre"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Saint_Kitts_and_Nevis.svg/500px-Flag_of_Saint_Kitts_and_Nevis.svg.png"
+  },
+  {
+    "id": "LCA",
+    "name": "Saint Lucia",
+    "capital": [
+      "Castries"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Saint_Lucia.svg/500px-Flag_of_Saint_Lucia.svg.png"
+  },
+  {
+    "id": "VCT",
+    "name": "Saint Vincent and the Grenadines",
+    "capital": [
+      "Kingstown"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Flag_of_Saint_Vincent_and_the_Grenadines.svg/500px-Flag_of_Saint_Vincent_and_the_Grenadines.svg.png"
+  },
+  {
+    "id": "WSM",
+    "name": "Samoa",
+    "capital": [
+      "Apia"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Flag_of_Samoa.svg/500px-Flag_of_Samoa.svg.png"
+  },
+  {
+    "id": "SMR",
+    "name": "San Marino",
+    "capital": [
+      "San Marino"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Flag_of_San_Marino.svg/500px-Flag_of_San_Marino.svg.png"
+  },
+  {
+    "id": "STP",
+    "name": "São Tomé and Príncipe",
+    "capital": [
+      "São Tomé"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg/500px-Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe.svg.png"
+  },
+  {
+    "id": "SAU",
+    "name": "Saudi Arabia",
+    "capital": [
+      "Riyadh"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Saudi_Arabia.svg/500px-Flag_of_Saudi_Arabia.svg.png"
+  },
+  {
+    "id": "SEN",
+    "name": "Senegal",
+    "capital": [
+      "Dakar"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Flag_of_Senegal.svg/500px-Flag_of_Senegal.svg.png"
+  },
+  {
+    "id": "SRB",
+    "name": "Serbia",
+    "capital": [
+      "Belgrade"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_Serbia.svg/500px-Flag_of_Serbia.svg.png"
+  },
+  {
+    "id": "SYC",
+    "name": "Seychelles",
+    "capital": [
+      "Victoria"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Seychelles.svg/500px-Flag_of_Seychelles.svg.png"
+  },
+  {
+    "id": "SLE",
+    "name": "Sierra Leone",
+    "capital": [
+      "Freetown"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Flag_of_Sierra_Leone.svg/500px-Flag_of_Sierra_Leone.svg.png"
+  },
+  {
+    "id": "SGP",
+    "name": "Singapore",
+    "capital": [
+      "Singapore"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/500px-Flag_of_Singapore.svg.png"
+  },
+  {
+    "id": "SVK",
+    "name": "Slovakia",
+    "capital": [
+      "Bratislava"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Flag_of_Slovakia.svg/500px-Flag_of_Slovakia.svg.png"
+  },
+  {
+    "id": "SVN",
+    "name": "Slovenia",
+    "capital": [
+      "Ljubljana"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Flag_of_Slovenia.svg/500px-Flag_of_Slovenia.svg.png"
+  },
+  {
+    "id": "SLB",
+    "name": "Solomon Islands",
+    "capital": [
+      "Honiara"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Flag_of_the_Solomon_Islands.svg/500px-Flag_of_the_Solomon_Islands.svg.png"
+  },
+  {
+    "id": "SOM",
+    "name": "Somalia",
+    "capital": [
+      "Mogadishu"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Flag_of_Somalia.svg/500px-Flag_of_Somalia.svg.png"
+  },
+  {
+    "id": "ZAF",
+    "name": "South Africa",
+    "capital": [
+      "Pretoria",
+      "Cape Town",
+      "Bloemfontein"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Flag_of_South_Africa.svg/500px-Flag_of_South_Africa.svg.png"
+  },
+  {
+    "id": "KOR",
+    "name": "South Korea",
+    "capital": [
+      "Seoul"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_South_Korea.svg/500px-Flag_of_South_Korea.svg.png"
+  },
+  {
+    "id": "SSD",
+    "name": "South Sudan",
+    "capital": [
+      "Juba"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_South_Sudan.svg/500px-Flag_of_South_Sudan.svg.png"
+  },
+  {
+    "id": "ESP",
+    "name": "Spain",
+    "capital": [
+      "Madrid"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/500px-Flag_of_Spain.svg.png"
+  },
+  {
+    "id": "LKA",
+    "name": "Sri Lanka",
+    "capital": [
+      "Colombo",
+      "Sri Jayawardenepura Kotte"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Sri_Lanka.svg/500px-Flag_of_Sri_Lanka.svg.png"
+  },
+  {
+    "id": "SDN",
+    "name": "Sudan",
+    "capital": [
+      "Khartoum"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Flag_of_Sudan.svg/500px-Flag_of_Sudan.svg.png"
+  },
+  {
+    "id": "SUR",
+    "name": "Suriname",
+    "capital": [
+      "Paramaribo"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Flag_of_Suriname.svg/500px-Flag_of_Suriname.svg.png"
+  },
+  {
+    "id": "SWE",
+    "name": "Sweden",
+    "capital": [
+      "Stockholm"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Sweden.svg/500px-Flag_of_Sweden.svg.png"
+  },
+  {
+    "id": "CHE",
+    "name": "Switzerland",
+    "capital": [
+      "Bern"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Switzerland.svg/500px-Flag_of_Switzerland.svg.png"
+  },
+  {
+    "id": "SYR",
+    "name": "Syria",
+    "capital": [
+      "Damascus"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Flag_of_Syria_(2025-).svg/500px-Flag_of_Syria_(2025-).svg.png"
+  },
+  {
+    "id": "TJK",
+    "name": "Tajikistan",
+    "capital": [
+      "Dushanbe"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Flag_of_Tajikistan.svg/500px-Flag_of_Tajikistan.svg.png"
+  },
+  {
+    "id": "TZA",
+    "name": "Tanzania",
+    "capital": [
+      "Dodoma"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Flag_of_Tanzania.svg/500px-Flag_of_Tanzania.svg.png"
+  },
+  {
+    "id": "THA",
+    "name": "Thailand",
+    "capital": [
+      "Bangkok"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/500px-Flag_of_Thailand.svg.png"
+  },
+  {
+    "id": "BHS",
+    "name": "The Bahamas",
+    "capital": [
+      "Nassau"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Flag_of_the_Bahamas.svg/500px-Flag_of_the_Bahamas.svg.png"
+  },
+  {
+    "id": "GMB",
+    "name": "The Gambia",
+    "capital": [
+      "Banjul"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_The_Gambia.svg/500px-Flag_of_The_Gambia.svg.png"
+  },
+  {
+    "id": "TLS",
+    "name": "Timor-Leste",
+    "capital": [
+      "Dili"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Flag_of_East_Timor.svg/500px-Flag_of_East_Timor.svg.png"
+  },
+  {
+    "id": "TGO",
+    "name": "Togo",
+    "capital": [
+      "Lomé"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Flag_of_Togo_(3-2).svg/500px-Flag_of_Togo_(3-2).svg.png"
+  },
+  {
+    "id": "TON",
+    "name": "Tonga",
+    "capital": [
+      "Nukuʻalofa"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Tonga.svg/500px-Flag_of_Tonga.svg.png"
+  },
+  {
+    "id": "TTO",
+    "name": "Trinidad and Tobago",
+    "capital": [
+      "Port of Spain"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Flag_of_Trinidad_and_Tobago.svg/500px-Flag_of_Trinidad_and_Tobago.svg.png"
+  },
+  {
+    "id": "TUN",
+    "name": "Tunisia",
+    "capital": [
+      "Tunis"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Tunisia.svg/500px-Flag_of_Tunisia.svg.png"
+  },
+  {
+    "id": "TUR",
+    "name": "Turkey",
+    "capital": [
+      "Ankara"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Flag_of_Turkey.svg/500px-Flag_of_Turkey.svg.png"
+  },
+  {
+    "id": "TKM",
+    "name": "Turkmenistan",
+    "capital": [
+      "Ashgabat"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Turkmenistan.svg/500px-Flag_of_Turkmenistan.svg.png"
+  },
+  {
+    "id": "TUV",
+    "name": "Tuvalu",
+    "capital": [
+      "Funafuti"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Flag_of_Tuvalu.svg/500px-Flag_of_Tuvalu.svg.png"
+  },
+  {
+    "id": "UGA",
+    "name": "Uganda",
+    "capital": [
+      "Kampala"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Flag_of_Uganda.svg/500px-Flag_of_Uganda.svg.png"
+  },
+  {
+    "id": "UKR",
+    "name": "Ukraine",
+    "capital": [
+      "Kyiv"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/500px-Flag_of_Ukraine.svg.png"
+  },
+  {
+    "id": "ARE",
+    "name": "United Arab Emirates",
+    "capital": [
+      "Abu Dhabi"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_United_Arab_Emirates.svg/500px-Flag_of_the_United_Arab_Emirates.svg.png"
+  },
+  {
+    "id": "GBR",
+    "name": "United Kingdom",
+    "capital": [
+      "London"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_(3-5).svg/500px-Flag_of_the_United_Kingdom_(3-5).svg.png"
+  },
+  {
+    "id": "USA",
+    "name": "United States",
+    "capital": [
+      "Washington, D.C."
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/Flag_of_the_United_States_(DDD-F-416E_specifications).svg/500px-Flag_of_the_United_States_(DDD-F-416E_specifications).svg.png"
+  },
+  {
+    "id": "URY",
+    "name": "Uruguay",
+    "capital": [
+      "Montevideo"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Uruguay.svg/500px-Flag_of_Uruguay.svg.png"
+  },
+  {
+    "id": "UZB",
+    "name": "Uzbekistan",
+    "capital": [
+      "Tashkent"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Uzbekistan.svg/500px-Flag_of_Uzbekistan.svg.png"
+  },
+  {
+    "id": "VUT",
+    "name": "Vanuatu",
+    "capital": [
+      "Port Vila"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Vanuatu.svg/500px-Flag_of_Vanuatu.svg.png"
+  },
+  {
+    "id": "VAT",
+    "name": "Vatican City",
+    "capital": [
+      "Vatican City"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/Flag_of_Vatican_City_(2023%E2%80%93present).svg/500px-Flag_of_Vatican_City_(2023%E2%80%93present).svg.png"
+  },
+  {
+    "id": "VEN",
+    "name": "Venezuela",
+    "capital": [
+      "Caracas"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/500px-Flag_of_Venezuela.svg.png"
+  },
+  {
+    "id": "VNM",
+    "name": "Vietnam",
+    "capital": [
+      "Hanoi"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Vietnam.svg/500px-Flag_of_Vietnam.svg.png"
+  },
+  {
+    "id": "YEM",
+    "name": "Yemen",
+    "capital": [
+      "Sanaa",
+      "Aden"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Flag_of_Yemen.svg/500px-Flag_of_Yemen.svg.png"
+  },
+  {
+    "id": "ZMB",
+    "name": "Zambia",
+    "capital": [
+      "Lusaka"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Zambia.svg/500px-Flag_of_Zambia.svg.png"
+  },
+  {
+    "id": "ZWE",
+    "name": "Zimbabwe",
+    "capital": [
+      "Harare"
+    ],
+    "flagUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Flag_of_Zimbabwe.svg/500px-Flag_of_Zimbabwe.svg.png"
+  }
+]
